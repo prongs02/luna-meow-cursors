@@ -7,7 +7,7 @@
 
 ## 下载
 
-**[点击下载安装包（ZIP）](https://github.com/prongs02/luna-meow-cursors/releases/download/v1.0.0/LunaCursor-v3-Windows1.zip)** · [查看最新版本](https://github.com/prongs02/luna-meow-cursors/releases/latest)
+**[点击下载安装包（ZIP）](https://github.com/prongs02/luna-meow-cursors/releases/download/v1.0.0/LunaCursor-Windows-v1.0.zip)** · [查看最新版本](https://github.com/prongs02/luna-meow-cursors/releases/latest)
 
 ## 使用方法
 
