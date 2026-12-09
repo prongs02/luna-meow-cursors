@@ -2,7 +2,9 @@
 
 **Luna Meow Cursors** · V1.0 · 非官方同人作品
 
-一套《三角洲行动》露娜喵主题的 Windows 静态鼠标指针。红温持刀、射箭、抱着非洲之心、星星眼和四向探头，陪你摸鱼、办公和浏览网页。
+[![下载安装包](https://img.shields.io/badge/下载-露娜喵鼠标主题-967BB6?style=for-the-badge)](https://github.com/prongs02/luna-meow-cursors/releases/latest)
+
+Windows 10 / 11 · 17 种指针 · 一键安装与恢复
 
 ![17 种露娜喵指针总览](docs/overview.png)
 
