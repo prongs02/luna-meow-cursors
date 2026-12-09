@@ -1,0 +1,345 @@
+[
+  {
+    "role": "Arrow",
+    "file": "normal_select.cur",
+    "label": "正常选择",
+    "theme": "红温持刀露娜",
+    "artwork_index": 1,
+    "hotspot_at_128": [
+      4,
+      4
+    ],
+    "sizes": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "character_scale": 0.92
+  },
+  {
+    "role": "Help",
+    "file": "help_select.cur",
+    "label": "帮助选择",
+    "theme": "疑惑露娜",
+    "artwork_index": 2,
+    "hotspot_at_128": [
+      4,
+      4
+    ],
+    "sizes": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "character_scale": 0.92
+  },
+  {
+    "role": "AppStarting",
+    "file": "working_in_background.cur",
+    "label": "后台运行",
+    "theme": "跑路露娜",
+    "artwork_index": 10,
+    "hotspot_at_128": [
+      4,
+      4
+    ],
+    "sizes": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "character_scale": 0.92
+  },
+  {
+    "role": "Wait",
+    "file": "busy.cur",
+    "label": "忙 / 等待",
+    "theme": "大哭露娜",
+    "artwork_index": 4,
+    "hotspot_at_128": [
+      19,
+      20
+    ],
+    "sizes": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "character_scale": 0.92
+  },
+  {
+    "role": "Crosshair",
+    "file": "precision_select.cur",
+    "label": "精确选择",
+    "theme": "射箭露娜",
+    "artwork_index": 7,
+    "hotspot_at_128": [
+      19,
+      20
+    ],
+    "sizes": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "character_scale": 0.92
+  },
+  {
+    "role": "IBeam",
+    "file": "text_select.cur",
+    "label": "文本选择",
+    "theme": "射箭露娜",
+    "artwork_index": 7,
+    "hotspot_at_128": [
+      11,
+      64
+    ],
+    "sizes": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "character_scale": 0.92
+  },
+  {
+    "role": "NWPen",
+    "file": "handwriting.cur",
+    "label": "手写",
+    "theme": "爱心露娜",
+    "artwork_index": 3,
+    "hotspot_at_128": [
+      5,
+      123
+    ],
+    "sizes": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "character_scale": 0.92
+  },
+  {
+    "role": "No",
+    "file": "unavailable.cur",
+    "label": "不可用",
+    "theme": "气急败坏露娜",
+    "artwork_index": 6,
+    "hotspot_at_128": [
+      19,
+      20
+    ],
+    "sizes": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "character_scale": 0.92
+  },
+  {
+    "role": "SizeNS",
+    "file": "vertical_resize.cur",
+    "label": "垂直调整",
+    "theme": "向上探头露娜",
+    "artwork_index": 5,
+    "hotspot_at_128": [
+      64,
+      20
+    ],
+    "sizes": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "character_scale": 0.92,
+    "resize_pose": {
+      "mirror": false,
+      "rotation_ccw": 35,
+      "anchor": "bottom"
+    }
+  },
+  {
+    "role": "SizeWE",
+    "file": "horizontal_resize.cur",
+    "label": "水平调整",
+    "theme": "向左探头露娜",
+    "artwork_index": 5,
+    "hotspot_at_128": [
+      20,
+      64
+    ],
+    "sizes": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "character_scale": 0.92,
+    "resize_pose": {
+      "mirror": true,
+      "rotation_ccw": 30,
+      "anchor": "right"
+    }
+  },
+  {
+    "role": "SizeNWSE",
+    "file": "diagonal_resize_nwse.cur",
+    "label": "斜向调整 ↖↘",
+    "theme": "向左上探头露娜",
+    "artwork_index": 5,
+    "hotspot_at_128": [
+      19,
+      19
+    ],
+    "sizes": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "character_scale": 0.92,
+    "resize_pose": {
+      "mirror": true,
+      "rotation_ccw": 0,
+      "anchor": "bottom_right"
+    }
+  },
+  {
+    "role": "SizeNESW",
+    "file": "diagonal_resize_nesw.cur",
+    "label": "斜向调整 ↙↗",
+    "theme": "向右上探头露娜",
+    "artwork_index": 5,
+    "hotspot_at_128": [
+      109,
+      19
+    ],
+    "sizes": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "character_scale": 0.92,
+    "resize_pose": {
+      "mirror": false,
+      "rotation_ccw": 0,
+      "anchor": "bottom_left"
+    }
+  },
+  {
+    "role": "SizeAll",
+    "file": "move.cur",
+    "label": "移动",
+    "theme": "星星眼露娜",
+    "artwork_index": 8,
+    "hotspot_at_128": [
+      19,
+      19
+    ],
+    "sizes": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "character_scale": 0.92
+  },
+  {
+    "role": "UpArrow",
+    "file": "alternate_select.cur",
+    "label": "候选选择",
+    "theme": "得意露娜",
+    "artwork_index": 9,
+    "hotspot_at_128": [
+      20,
+      4
+    ],
+    "sizes": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "character_scale": 0.92
+  },
+  {
+    "role": "Hand",
+    "file": "link_select.cur",
+    "label": "链接选择",
+    "theme": "非洲之心露娜",
+    "artwork_index": 12,
+    "hotspot_at_128": [
+      13,
+      4
+    ],
+    "sizes": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "character_scale": 0.92
+  },
+  {
+    "role": "Pin",
+    "file": "location_select.cur",
+    "label": "位置选择",
+    "theme": "侦查露娜",
+    "artwork_index": 11,
+    "hotspot_at_128": [
+      17,
+      40
+    ],
+    "sizes": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "character_scale": 0.92
+  },
+  {
+    "role": "Person",
+    "file": "person_select.cur",
+    "label": "人员选择",
+    "theme": "星星眼露娜",
+    "artwork_index": 8,
+    "hotspot_at_128": [
+      20,
+      20
+    ],
+    "sizes": [
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "character_scale": 0.92
+  }
+]

@@ -1,0 +1,2 @@
+# Rebuild and verify only; end users do not need Python.
+Pillow==12.3.0
